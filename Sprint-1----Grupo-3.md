@@ -1,4 +1,4 @@
-# Sprint 1
+# Sprint 1 - Grupo 3
 ## CAMAAR
 ### Integrantes
 - Ana Paula Oliveira da Nóbrega Costa - 190142120
